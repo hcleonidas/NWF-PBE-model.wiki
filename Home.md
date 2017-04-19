@@ -9,7 +9,7 @@ These programs were partly modified from Tongli Shen's Fortran program.
 
 # File List
 * ## main 
-The main program, which can read ASCII files, do numerical forecast and plot figures for 24 hours in 20*16 fields. You can change "zc.T" into "zr.T" to plot the initial fields and it is the same with "uc" and "ur", "vc" and "vr".
+The main program can read ASCII files, do numerical forecast and plot figures for 24 hours in 20*16 fields. You can change "zc.T" into "zr.T" to plot the initial fields and it is the same with "uc" and "ur", "vc" and "vr".
 
 * ## cmf
 cmf is used to compute map factors(rm) and Coriolis parameter(f).
