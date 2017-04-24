@@ -5,7 +5,7 @@ These programs were partly modified from Tongli Shen's Fortran program.
 1. Python 2.7
 2. Numpy
 3. Matplotlib 
-4. Cartopy
+4. Cartopy (click [here](http://bbs.06climate.com/forum.php?mod=viewthread&tid=33601) for how to install it)
 
 # File List
 * ## main 
@@ -37,5 +37,4 @@ ta is transmiting arrays.
 
 * ### tbv
 tbv is transmiting boundary values. 
-
 
